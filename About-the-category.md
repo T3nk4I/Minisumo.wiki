@@ -23,8 +23,8 @@ The dohyo is the ring where the robots will battle, this is a circular arena, us
 ![Minisumo Dohyo](https://github.com/user-attachments/assets/39eb45a3-48e6-4f3c-a6fb-0c6057f3a6fc)
 
 ## The start module
-In most of the tournaments, you will have to use what is called a "Start module" this module is an IR receiver, that, get IR signals from what we call "Judge controller" which is a IR remote that send different signals to the start module so the robot can perform certain actions, these actions are usually *bind* *go* and *stop*. These remotes are used so that the robots can be activated simultaneously and without the intervention of the robot makers, that way, the fight is more equal.\\
-The most common start modules are:\\
+In most of the tournaments, you will have to use what is called a "Start module" this module is an IR receiver, that, get IR signals from what we call "Judge controller" which is a IR remote that send different signals to the start module so the robot can perform certain actions, these actions are usually *bind* *go* and *stop*. These remotes are used so that the robots can be activated simultaneously and without the intervention of the robot makers, that way, the fight is more equal. \\
+The most common start modules are:
 * Jsumo: used in brazil, all japan sumo tournament, turkey, etc. probably the most used start module around the world.
 * RobotStartModule: used in most of european competitions, like RoboChallenge. There are guides of how to implement and make your own in [their page](https://p1r.se/startmodule/).
 * IngenieroMaker: used in mexican competitions.
